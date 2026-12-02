@@ -253,4 +253,8 @@ lifestyle/fitness:
 
 &nbsp; . . .
 
+> people change. it is necessary to speak the truth in a caring way. when you lie to others you lie to yourself. lies are prisons.  love is a bond that grows stronger over time. lust, beauty, novelty and grandiosity will fade over time. negativity is the enemy of creation (D. Lynch). the revolution will not be televised (Gil Scott-Heron)
+
+&nbsp; . . .
+
 [^^back to top^^](#jump-to-section)
