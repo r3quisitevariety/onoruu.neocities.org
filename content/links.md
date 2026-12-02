@@ -7,7 +7,7 @@ this page serves as a list of things that have impacted me in a positive way and
 ### _**>>>jump to section<<<**_
 
 - [personal](#personal)
-- [philosophy stuff](#philosophy-metaphysics-epistemology)
+- [philosophy](#philosophy-metaphysics-epistemology)
 - [media & art](#media-art)
 - [indie websites](#indie-websites)
 - [tech & internet](#tech-internet)
@@ -26,10 +26,6 @@ prose:
 - [About structure, the little things, and critical thinking](https://protesilaos.com/commentary/2026-10-01-structure-little-things-critical-thinking/)
 - [Minimalism as a Method for Reducing Mental Fatigue](https://literaturegirl.neocities.org/articles/minimalismasamethod)
 - [you should meet your online friends irl](https://transkatgirl.github.io/writings/2026/online-to-irl.html)
-- [Style is consistent constraint](https://stephango.com/style)
-- [night tapes on loner](/assets/iiris-on-loner)
-- [porter robinson on get your wish](/assets/gyw.jpg)
-- [Dictionary of Obscure Sorrows Excerpt](/assets/joen-koenig)
 
 videos:
 
@@ -48,9 +44,9 @@ videos:
 
 ### philosophy, metaphysics, epistemology
 
-- [The Egg - A Short Story](https://youtu.be/h6fcK_fRYaI)
 - [Ego Death & Reality vs Dream](https://youtu.be/YspFR9JAq3w)
-- [minecraft end poem](/assets/end-poem)
+- [The Egg - A Short Story](https://youtu.be/h6fcK_fRYaI)
+- [the end poem](/assets/end-poem)
 
 ...
 
@@ -111,6 +107,7 @@ mutuals/friends:
 
 ### tech // internet
 
+- [Style is consistent constraint](https://stephango.com/style)
 - [How can I get people to visit my website or optimise "SEO"?](https://ari.lt/faq#eb22cfb615c6e5170d11)
 - [What goes into my writing?](https://cadence.moe/blog/2022-02-08-what-goes-into-my-writing)
 - [Different People Type Differently](https://orangc.net/notes/typing-styles)
